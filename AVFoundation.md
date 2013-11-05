@@ -7,3 +7,4 @@ looks like we can create sample buffers, so in theory we should be able to pipe 
 but... the block buffer and image buffer seem opaque. Huh?
 
 CVPixelBuffer allows modification... is it interoperable?
+Yes, seems you actually get a CVPixelBuffer which is a subtype. Yay?
