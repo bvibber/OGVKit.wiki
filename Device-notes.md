@@ -1,5 +1,6 @@
 Average processing rates on disable-asm version, running 'Jarry' 640x360 video after fixing packet/frame rate bug:
 
+    Target rate:   5.65 MP/s decode, 5.65 MP/s draw
     iPhone 3Gs:     9.92,  5.10
     iPod Touch 4:  14.47,  7.43
     iPod Touch 5:  24.92, 12.15
