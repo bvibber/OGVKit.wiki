@@ -13,3 +13,5 @@ iPhone 5s is arm64, others are armv7.
 Assembly is disabled in libtheora build, as it's only got detection code for Windows and Linux. Needs to be patched for iOS?
 
 Current master code crashes on the iPhone 3Gs and iPod Touch 4 as it's drawing slower than it's decoding, so frame buffers grow unboundedly...
+
+The current drawing code is *really* bad though (pure software YCbCr->RGB conversion, and it hands off a UIImage to a UIImageView... which probably ain't so great!)
