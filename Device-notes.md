@@ -15,3 +15,5 @@ Assembly is disabled in libtheora build, as it's only got detection code for Win
 iPhone 3Gs plays back too slowly, but isn't actively crashing. Yay!
 
 The current drawing code is *really* bad though (pure software YCbCr->RGB conversion, and it hands off a UIImage to a UIImageView... which probably ain't so great!)
+
+I've also got some intermittent problem with the networking code appearing to download really slow. Not sure what's going on there; can sometimes repro it even if I comment out the actual decoding and playback!
