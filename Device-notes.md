@@ -1,4 +1,4 @@
-Average processing rates on disable-asm version, running 'Jarry' 640x360 video after fixing packet/frame rate bug:
+Average processing rates on disable-asm version, running ['Jarry' 640x360 video](https://commons.wikimedia.org/wiki/File%3AJarry_-_M%C3%A9tro_de_Montr%C3%A9al_%28640%C3%97360%29.ogv) after fixing packet/frame rate bug:
 
     Target rate:   5.65 MP/s decode, 5.65 MP/s draw
     iPhone 3Gs:     9.92,  5.10
