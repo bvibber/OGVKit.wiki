@@ -1,3 +1,3 @@
-Welcome to the OgvKit wiki!
+Welcome to the OGVKit wiki!
 
 * [Device notes](https://github.com/brion/OgvKit/wiki/Device-notes)
