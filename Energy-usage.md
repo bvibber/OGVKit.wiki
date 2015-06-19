@@ -11,3 +11,13 @@ Run the demo app in Xcode, then click on the Energy Report from the debug/device
 * WebM 360p runs well within the 'Low' energy usage
 * WebM 480p runs on the high end of 'Low'
 * WebM 720p runs around the 'Low'/'High' margin
+
+# iPod Touch 5th-gen
+
+* Ogg 160p runs well within the 'Low' energy usage
+* Ogg 360p runs on the high end of 'Low'
+* Ogg 480p runs on the 'Low'/'High' margin
+
+* WebM 360p runs at the high end of 'Low'
+* WebM 480p runs at the low end of 'High'
+* WebM 720p too stuttery
