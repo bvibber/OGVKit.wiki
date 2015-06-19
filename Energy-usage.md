@@ -1,5 +1,7 @@
 Testing energy usage with Xcode 7 and iOS 9 beta...
 
+See also [blog post](https://brionv.com/log/2015/06/19/webm-and-ogg-energy-usage-on-ios-9-beta-with-ogvkit/).
+
 # Notes
 
 The download runs at maximum network speed, so energy usage is quite high initially. Once buffering completes, the energy (and CPU) usage settles down.
