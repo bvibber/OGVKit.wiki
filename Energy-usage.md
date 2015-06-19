@@ -3,6 +3,7 @@ Testing energy usage with Xcode 7 and iOS 9 beta...
 See also [blog post](https://brionv.com/log/2015/06/19/webm-and-ogg-energy-usage-on-ios-9-beta-with-ogvkit/).
 
 ![Xcode screenshot](https://brionv.com/log/wp-content/uploads/2015/06/energy-before-n-after-1024x286.png)
+![Meter showing 'Low'](https://brionv.com/log/wp-content/uploads/2015/06/energy-low-300x130.png)
 
 # Notes
 
