@@ -67,4 +67,6 @@ To be fancier, need to determine where we are in the audio queues nearly sample-
 
 Plans above are fairly basic and should work with existing transcodes produced on Wikimedia Commons, for both .ogv and .webm.
 
+One obvious downside is that prepping a new stream switch requires a few seeks to get the headers and cue data filled out. These can be pre-fetched though.
+
 Things might be able to be better/smoother/faster/more consistent with more metadata or specially-formatted streams. Research MPEG-DASH more...!
