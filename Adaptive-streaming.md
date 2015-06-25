@@ -1,5 +1,7 @@
 # Adaptive streaming for OGVKit
 
+You know how Netflix will bump the resolution of your TV shows down and up to match your network conditions? And how it mostly does that smoothly without annoying you as much as it used to when it would stop and go "BUFFERING" for 30 seconds? Yeah, that's nice. Let's try to do that too.
+
 ## Performance budget
 
 The key of any sort of adaptive streaming is measuring something to adapt to. We have two main resources that we need to budget in streaming video playback:
