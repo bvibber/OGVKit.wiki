@@ -32,9 +32,9 @@ For MPEG-DASH streaming it should be available from the manifest. (Research me)
 The first stage for adding adapting streaming is to detect when we're exceeding our bandwidth or CPU budget so much we're pausing, and take advantage of those pauses to switch sources.
 
 Primitive way:
+* pause
 * open a new input stream with the new source
 * open a new decoder instance with the new stream
-* pause
 * save the current playback position
 * close old decoder
 * attach new decoder
