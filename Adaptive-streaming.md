@@ -61,3 +61,8 @@ This should in many cases avoid a significant pause, but will have audio discont
 
 To be fancier, need to determine where we are in the audio queues nearly sample-accurate. May have to divide up audio buffers to avoid discontinuities, if the audio packets don't line up right.
 
+## Metadata? DASH?
+
+Plans above are fairly basic and should work with existing transcodes produced on Wikimedia Commons, for both .ogv and .webm.
+
+Things might be able to be better/smoother/faster/more consistent with more metadata or specially-formatted streams. Research MPEG-DASH more...!
